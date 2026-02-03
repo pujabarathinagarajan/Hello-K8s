@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hello-k8s-config
+  namespace: hello-k8s
+  labels:
+    app.kubernetes.io/name: hello-k8s
+data:
+  GREETING: "Hello from pod"
+  ENV_NAME: "base"
